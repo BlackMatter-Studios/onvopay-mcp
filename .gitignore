@@ -1,0 +1,5 @@
+node_modules/
+backups/
+scripts/openapi.yaml
+.env
+credentials

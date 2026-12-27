@@ -1,0 +1,36 @@
+{
+  "name": "onvopay-mcp",
+  "version": "1.2.0",
+  "description": "Unofficial MCP server for the ONVO (OnvoPay) REST API. Read-only by default.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "onvopay-mcp": "server.mjs"
+  },
+  "scripts": {
+    "gen:endpoints": "node scripts/gen-endpoints.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76",
+    "yaml": "^2.9.1"
+  },
+  "license": "Apache-2.0",
+  "author": "BlackMatter Studios",
+  "homepage": "https://onvopay.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlackMatter-Studios/onvopay-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "onvo",
+    "onvopay",
+    "payments",
+    "model-context-protocol"
+  ]
+}

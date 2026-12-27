@@ -1,0 +1,747 @@
+[
+ {
+  "method": "GET",
+  "path": "/v1/connected-accounts",
+  "tag": "Marketplaces",
+  "summary": "Listar cuentas conectadas",
+  "auth": "SecretApiKey",
+  "query": [
+   "status",
+   "startingAfter",
+   "endingBefore",
+   "limit"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/connected-accounts",
+  "tag": "Marketplaces",
+  "summary": "Crear una cuenta conectada",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/connected-accounts/{id}",
+  "tag": "Marketplaces",
+  "summary": "Obtener una cuenta conectada",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/connected-accounts/{id}",
+  "tag": "Marketplaces",
+  "summary": "Actualizar una cuenta conectada",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/connected-accounts/{id}/weekly-fees",
+  "tag": "Marketplaces",
+  "summary": "Configurar una tarifa semanal",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/connected-accounts/{id}/onboarding-link",
+  "tag": "Marketplaces",
+  "summary": "Regenerar enlace de onboarding",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/customers",
+  "tag": "Clientes",
+  "summary": "Listar todos los Clientes",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "email",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/customers",
+  "tag": "Clientes",
+  "summary": "Crear un Cliente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/customers/{id}",
+  "tag": "Clientes",
+  "summary": "Obtener un Cliente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/customers/{id}",
+  "tag": "Clientes",
+  "summary": "Actualizar un Cliente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/customers/{id}",
+  "tag": "Clientes",
+  "summary": "Borrar un Cliente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/customers/{id}/payment-methods",
+  "tag": "Clientes",
+  "summary": "Obtener los métodos de pago de un Cliente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/customers/{id}/subscriptions",
+  "tag": "Clientes",
+  "summary": "Obtener los cargos recurrentes de un Cliente",
+  "auth": "SecretApiKey",
+  "query": [
+   "startingAfter",
+   "endingBefore",
+   "limit"
+  ]
+ },
+ {
+  "method": "GET",
+  "path": "/v1/customers/{id}/payment-intents",
+  "tag": "Clientes",
+  "summary": "Obtener las intenciones de pago de un Cliente",
+  "auth": "SecretApiKey",
+  "query": [
+   "startingAfter",
+   "endingBefore",
+   "limit"
+  ]
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-methods",
+  "tag": "Métodos de pago",
+  "summary": "Listar todos los Métodos de pago",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-methods",
+  "tag": "Métodos de pago",
+  "summary": "Crear un Método de pago",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-methods/{id}/detach",
+  "tag": "Métodos de pago",
+  "summary": "Desconectar un Método de pago",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-methods/{id}",
+  "tag": "Métodos de pago",
+  "summary": "Obtener un Método de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-methods/{id}",
+  "tag": "Métodos de pago",
+  "summary": "Actualizar un Método de pago",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-methods/{id}/verify",
+  "tag": "Métodos de pago",
+  "summary": "Verificar un Método de pago",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-methods/{id}/verification",
+  "tag": "Métodos de pago",
+  "summary": "Obtener verificación de un Método de pago",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/bank-accounts/check-info",
+  "tag": "Métodos de pago",
+  "summary": "Validar información de una cuenta bancaria",
+  "auth": "PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/mobile-transfers/list",
+  "tag": "SINPE Móvil",
+  "summary": "Listar pagos por SINPE Móvil",
+  "auth": "SecretApiKey",
+  "query": [
+   "sortOrder",
+   "status",
+   "SINPERefNumber",
+   "originId",
+   "originName",
+   "description",
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-intents",
+  "tag": "Intenciones de pago",
+  "summary": "Crear una Intención de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/refunds",
+  "tag": "Reembolsos",
+  "summary": "Crear un Reembolso",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/refunds/{id}",
+  "tag": "Reembolsos",
+  "summary": "Obtener un Reembolso",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-intents/account",
+  "tag": "Intenciones de pago",
+  "summary": "Listar todas las Intenciones de pago",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-intents/{id}",
+  "tag": "Intenciones de pago",
+  "summary": "Obtener una Intención de pago",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-intents/{id}",
+  "tag": "Intenciones de pago",
+  "summary": "Actualizar una Intención de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-intents/{id}/confirm",
+  "tag": "Intenciones de pago",
+  "summary": "Confirmar una Intención de pago",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-intents/{id}/capture",
+  "tag": "Intenciones de pago",
+  "summary": "Capturar una Intención de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-intents/{id}/cancel",
+  "tag": "Intenciones de pago",
+  "summary": "Cancelar una Intención de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/products",
+  "tag": "Productos",
+  "summary": "Listar todos los Productos",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/products",
+  "tag": "Productos",
+  "summary": "Crear un Producto",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/products/{id}",
+  "tag": "Productos",
+  "summary": "Obtener un Producto",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/products/{id}",
+  "tag": "Productos",
+  "summary": "Actualizar un Producto",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/products/{id}",
+  "tag": "Productos",
+  "summary": "Borrar un Producto",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/prices",
+  "tag": "Precios",
+  "summary": "Listar todos los Precios",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/prices",
+  "tag": "Precios",
+  "summary": "Crear un Precio",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/prices/{id}",
+  "tag": "Precios",
+  "summary": "Obtener un Precio",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/prices/{id}",
+  "tag": "Precios",
+  "summary": "Actualizar un Precio",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/prices/{id}",
+  "tag": "Precios",
+  "summary": "Borrar un Precio",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/checkout/sessions/one-time-link",
+  "tag": "Sesiones de Checkout",
+  "summary": "Crear una Sesión de Checkout",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/checkout/sessions/link/{paymentLinkId}",
+  "tag": "Sesiones de Checkout",
+  "summary": "Crear una sesión desde un link de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/checkout/sessions/{id}",
+  "tag": "Sesiones de Checkout",
+  "summary": "Obtener una Sesión de Checkout",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/checkout/sessions/one-time-link/{id}",
+  "tag": "Sesiones de Checkout",
+  "summary": "Obtener un link de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/checkout/sessions/{id}/confirm",
+  "tag": "Sesiones de Checkout",
+  "summary": "Confirmar una Sesión de Checkout",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/checkout/sessions/{id}/line-item",
+  "tag": "Sesiones de Checkout",
+  "summary": "Actualizar item de una Sesión de Checkout",
+  "auth": "PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "PATCH",
+  "path": "/v1/checkout/sessions/{id}/customer",
+  "tag": "Sesiones de Checkout",
+  "summary": "Actualizar cliente de una Sesión de Checkout",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/checkout/sessions/{id}/expire",
+  "tag": "Sesiones de Checkout",
+  "summary": "Expirar una Sesión de Checkout",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/checkout/sessions/one-time-link/account",
+  "tag": "Sesiones de Checkout",
+  "summary": "Listar Sesiones de Checkout",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/coupons",
+  "tag": "Cupones",
+  "summary": "Listar Cupones",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/coupons",
+  "tag": "Cupones",
+  "summary": "Crear un Cupón",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/coupons/{id}",
+  "tag": "Cupones",
+  "summary": "Obtener un Cupón",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/coupons/{id}",
+  "tag": "Cupones",
+  "summary": "Actualizar un Cupón",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/coupons/{id}",
+  "tag": "Cupones",
+  "summary": "Borrar un Cupón",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/invoices",
+  "tag": "Renovaciones",
+  "summary": "Listar renovaciones",
+  "auth": "SecretApiKey",
+  "query": [
+   "subscriptionId",
+   "paymentIntentId",
+   "customerId",
+   "status",
+   "currency",
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "total[gte]",
+   "total[lte]",
+   "metadata[key]",
+   "metadata[value]",
+   "endingBefore",
+   "limit",
+   "startingAfter",
+   "expand"
+  ]
+ },
+ {
+  "method": "GET",
+  "path": "/v1/invoices/{id}",
+  "tag": "Renovaciones",
+  "summary": "Obtener una renovación",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/subscriptions",
+  "tag": "Cargos recurrentes",
+  "summary": "Listar todos los Cargos recurrentes",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "customerId",
+   "endingBefore",
+   "limit",
+   "startingAfter",
+   "status",
+   "email"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/subscriptions",
+  "tag": "Cargos recurrentes",
+  "summary": "Crear un Cargo recurrente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/subscriptions/{id}",
+  "tag": "Cargos recurrentes",
+  "summary": "Obtener un Cargo Recurrente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/subscriptions/{id}",
+  "tag": "Cargos recurrentes",
+  "summary": "Actualizar un Cargo recurrente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/subscriptions/{id}",
+  "tag": "Cargos recurrentes",
+  "summary": "Cancelar un Cargo recurrente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/subscriptions/{id}/confirm",
+  "tag": "Cargos recurrentes",
+  "summary": "Confirmar un Cargo recurrente",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/subscriptions/{id}/items",
+  "tag": "Cargos recurrentes",
+  "summary": "Agregar item a un Cargo recurrente",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "PATCH",
+  "path": "/v1/subscriptions/{id}/items/{item}",
+  "tag": "Cargos recurrentes",
+  "summary": "Actualizar item de un Cargo recurrente",
+  "auth": "SecretApiKey,PublishableApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/subscriptions/{id}/items/{itemId}",
+  "tag": "Cargos recurrentes",
+  "summary": "Borrar item de un Cargo recurrente",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/shipping-rates",
+  "tag": "Tarifas de envío",
+  "summary": "Listar todas las tarifas de envío",
+  "auth": "SecretApiKey",
+  "query": [
+   "createdAt[lt]",
+   "createdAt[lte]",
+   "createdAt[gt]",
+   "createdAt[gte]",
+   "endingBefore",
+   "limit",
+   "startingAfter"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/shipping-rates",
+  "tag": "Tarifas de envío",
+  "summary": "Crear una tarifa de envío",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/shipping-rates/{id}",
+  "tag": "Tarifas de envío",
+  "summary": "Obtener una tarifa de envío",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/shipping-rates/{id}",
+  "tag": "Tarifas de envío",
+  "summary": "Actualizar una tarifa de envío",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "DELETE",
+  "path": "/v1/shipping-rates/{id}",
+  "tag": "Tarifas de envío",
+  "summary": "Borrar una tarifa de envío",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-method-domains",
+  "tag": "Apple Pay",
+  "summary": "Listar dominios de métodos de pago",
+  "auth": "SecretApiKey",
+  "query": [
+   "domainName",
+   "enabled",
+   "limit",
+   "startingAfter",
+   "endingBefore"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-method-domains",
+  "tag": "Apple Pay",
+  "summary": "Registrar un dominio de métodos de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/payment-method-domains/{id}",
+  "tag": "Apple Pay",
+  "summary": "Obtener un dominio de métodos de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-method-domains/{id}",
+  "tag": "Apple Pay",
+  "summary": "Actualizar un dominio de métodos de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "POST",
+  "path": "/v1/payment-method-domains/{id}/validate",
+  "tag": "Apple Pay",
+  "summary": "Validar un dominio de métodos de pago",
+  "auth": "SecretApiKey",
+  "query": []
+ },
+ {
+  "method": "GET",
+  "path": "/v1/apple-pay/availability",
+  "tag": "Apple Pay",
+  "summary": "Consultar disponibilidad de Apple Pay",
+  "auth": "PublishableApiKey",
+  "query": [
+   "domainName"
+  ]
+ },
+ {
+  "method": "POST",
+  "path": "/v1/confirmation-tokens",
+  "tag": "Google Pay",
+  "summary": "Crear un método de pago de Google Pay",
+  "auth": "PublishableApiKey,SecretApiKey",
+  "query": []
+ }
+]
